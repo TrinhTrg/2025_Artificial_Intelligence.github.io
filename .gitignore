@@ -1,0 +1,4 @@
+# Bỏ qua môi trường ảo (Virtual Environment)
+venv/
+Recognition2_Web/venv/
+Recognition_final/venv/
